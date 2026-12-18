@@ -1,1 +1,1 @@
-# new-ind-ai-
+# new-ind-ai
